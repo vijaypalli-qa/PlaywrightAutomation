@@ -1,0 +1,16 @@
+{
+    "url": "/fr/store",
+    "email": "testemail@gmail.com",
+    "cardNumber": "5454545454545454",
+    "expiryDate": "11/29",
+    "cvv": "123",
+    "address": {
+      "title": "M.",
+      "firstName": "Test",
+      "lastName": "Name",
+      "street": "First Street",
+      "zip": "75001",
+      "city": "Paris",
+      "phone": "0987886757"
+    }
+  }
